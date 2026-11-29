@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Companion",
+    "slug": "innotoys-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/images/icon.png",
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FBF1E6"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.innotoys.app"
+    },
+    "android": {
+      "package": "com.innotoys.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#FAFAFA"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/images/favicon.png"
+    }
+  }
+}
